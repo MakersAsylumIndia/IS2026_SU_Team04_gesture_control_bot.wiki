@@ -1,21 +1,19 @@
 ## Project Title
-Write the name of your project here.
-Example: “Smart Composting System”
+Gesture-controlled car
 ___
 
 ## Problem Statement
-Briefly describe the problem you're solving and why it matters.
-Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”
+Lots of places are inaccessible to humans. Dangers such as radiation and extreme weather conditions make it inaccessible for humans. Lots of times, due to this, areas go unsupervised and lack surveillance, leading, after all, to the deaths of people in that area.
 ___
 
 ## Solution
-Summarize how your project solves the problem using technology/design.
+We aim to create a rover that can go into such dangerous zones or remote areas based on precise gesture readings to provide live feeds to users and aid people in need in time
 ___
 
 ## Additional Information
-Is there any additional information you would like to share about this project - inspiration, future goals etc
+As the next step, we would like to mount other types of sensors like heat and flame so that the rover can have better and more accurate readings of the surroundings
 ___
 
 ## TLDR
-Describe your project in 140 characters
+A rover that is gesture-controlled equipped with a camera.
 ___
