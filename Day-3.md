@@ -1,6 +1,3 @@
 ## DAY 3
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+tested the car,camera,mpu sensor out-assembled the car and the circuit for the transmitter-soldered the connections of the transmitter
+completed the working code for both the car and the transmitter.
