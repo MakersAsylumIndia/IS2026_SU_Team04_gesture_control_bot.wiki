@@ -1,6 +1,3 @@
 ## DAY 4
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+ Today,we covered the top part of the robot and found the working codes.We also mounted an esp cam that can provide us live feed from places where humans cannot go to also serve the purpose of surveillance.We are working on mounting an MQ2 gas sensor as well to detect smoke or gas and alert the users.Our tracks broke from multiple ends even after we tried fixing them so we are planning on 3D printing them based on the accurate dimensions
