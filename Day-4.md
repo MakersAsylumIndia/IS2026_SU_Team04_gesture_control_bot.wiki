@@ -1,3 +1,18 @@
 ## DAY 4
+Today we worked on improving the robot’s structure, functionality, and surveillance capabilities.
 
- Today,we covered the top part of the robot and found the working codes.We also mounted an esp cam that can provide us live feed from places where humans cannot go to also serve the purpose of surveillance.We are working on mounting an MQ2 gas sensor as well to detect smoke or gas and alert the users.Our tracks broke from multiple ends even after we tried fixing them so we are planning on 3D printing them based on the accurate dimensions
+Work Completed:-
+
+* Covered and assembled the top part of the robot
+* Found and tested the working codes for the system
+* Mounted an ESP CAM module to provide live video feed from areas that may be difficult or unsafe for humans to access
+* Began working on mounting an MQ2 gas sensor to detect smoke or gas leaks and alert users
+
+Challenges Faced:-
+
+* The robot tracks broke from multiple points during testing
+* Attempted repairs were unsuccessful, so we decided to redesign and 3D print new tracks using accurate dimensions
+
+Progress Notes:-
+
+The addition of the ESP CAM significantly improved the robot’s surveillance functionality. Work on integrating the MQ2 gas sensor is currently in progress to enhance safety and environmental monitoring features.
