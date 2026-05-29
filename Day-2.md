@@ -1,6 +1,21 @@
 ## DAY 2
+Today we focused on developing fabrication and prototyping skills while working on the initial components of the project.
+Skills Worked On:-
 
-worked on skills-woodwork-learned to use power tools-created the base and handle of the stamp-drilled them together-learned prototyping-created files for 3D printing and laser cutting the stamp
+* Woodworking
+* Learning to use power tools
+* Prototyping techniques
+* Preparing manufacturing files
 
-what worked for us:-
-allotting sufficient time for all skills
+Work Completed:-
+
+* Created the base and handle of the stamp
+* Drilled and assembled the parts together
+* Learned the basics of prototyping and iterative design
+* Created files for:
+    * 3D printing
+    * Laser cutting the stamp
+
+What Worked Well:-
+
+* Allotting sufficient time for each skill helped us work more efficiently and understand the processes better.
