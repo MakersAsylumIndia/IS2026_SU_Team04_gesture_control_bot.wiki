@@ -1,28 +1,30 @@
 ## DAY 1
 
-What we accomplished -
--Tank chassis creation done
--Main circuit diagram on Cirkit designer made
--IMU test code written
--Created a hand-sketched prototype
+Today marked the beginning of our project, where we focused on understanding the basics, planning the system, and learning essential fabrication skills.
 
-Workshops and skills-
--Woodwork
-    -Understanding types of tools
-    -Using hand tools to create a simple wooden block
--Soldering
-    -Understanding the steps to soldering
-    -Soldering blinky badge
+What We Accomplished:-
 
-What worked
-- Role distribution
+* Completed the tank chassis creation
+* Created the main circuit diagram on Cirkit Designer
+* Wrote the initial IMU test code
+* Created a hand-sketched prototype of the project
 
-What did not work
-- Jumping directly to circuit assembly
+Workshops and Skills Learned:-
 
-photos-
-<img width="3060" height="4080" alt="Ekansh sketching" src="https://github.com/user-attachments/assets/bfc2eedb-d0a2-49f8-8fc5-b818d22846ce" />
-<img width="960" height="1280" alt="Rian Assembling" src="https://github.com/user-attachments/assets/8899ee43-7071-40fa-9a33-46fc16982256" />
-<img width="720" height="1280" alt="Ekansh assembling" src="https://github.com/user-attachments/assets/ea0f8311-9098-4257-9975-6d95a4dbb29a" />
+Woodwork
 
+* Understood different types of tools
+* Used hand tools to create a simple wooden block
 
+Soldering
+
+* Learned the steps and basics of soldering
+* Practiced soldering by making a blinky badge
+
+What Worked Well:-
+
+* Proper role distribution within the team improved efficiency and coordination
+
+What Did Not Work:-
+
+* Jumping directly into circuit assembly without enough planning created some confusion initially
